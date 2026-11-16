@@ -1,25 +1,25 @@
 class TerminalAichat < Formula
   desc "A cli for AI/LLM chat in terminal. Extremely simple and easy to use. Using OpenAI-compatible `/v1/chat/completion` API"
   homepage "https://github.com/ctxinf/terminal-aichat"
-  version "2.5.0"
+  version "2.6.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/ctxinf/terminal-aichat/releases/download/v2.5.0/terminal-aichat-aarch64-apple-darwin.tar.xz"
-      sha256 "c11f42297371fabdf20ba0e82d4c419c17102bf43d1c36e5d7c6490d1b87ebed"
+      url "https://github.com/ctxinf/terminal-aichat/releases/download/v2.6.0/terminal-aichat-aarch64-apple-darwin.tar.xz"
+      sha256 "762b73126733de4b1059e378987697dce87d217f2750cc6d481b532d89875917"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/ctxinf/terminal-aichat/releases/download/v2.5.0/terminal-aichat-x86_64-apple-darwin.tar.xz"
-      sha256 "5de2b05cb626fc4e4783542e324a04560653c2a878fa46de4af8d69f2e10835f"
+      url "https://github.com/ctxinf/terminal-aichat/releases/download/v2.6.0/terminal-aichat-x86_64-apple-darwin.tar.xz"
+      sha256 "4c45bcd3b1a584f2429824e5aac91e29ce233ebae1cec552aade0a83653bdfd2"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/ctxinf/terminal-aichat/releases/download/v2.5.0/terminal-aichat-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "17856f44305bddb62bbc9f9551acd9d987f19de5295031e1743c32b6de2859e9"
+      url "https://github.com/ctxinf/terminal-aichat/releases/download/v2.6.0/terminal-aichat-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "c270b301e263d790af9d5209c6f502ed9a99c9dcaef25718c8a1e6657563e4a3"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/ctxinf/terminal-aichat/releases/download/v2.5.0/terminal-aichat-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "e6b42514b70bed51b8343fbb7ee8df0e098937322cac91f48faaa957fdf3edcf"
+      url "https://github.com/ctxinf/terminal-aichat/releases/download/v2.6.0/terminal-aichat-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "3093f8b7274946a28ba621591cf12804df0f9c23854b5df163f2977282e9e3e7"
     end
   end
   license "MIT"
