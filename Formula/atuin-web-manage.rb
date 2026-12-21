@@ -1,25 +1,25 @@
 class AtuinWebManage < Formula
-  desc "Local web UI to manage (search, edit, bulk-delete) atuin shell history"
+  desc "A local web UI for managing atuin shell history"
   homepage "https://github.com/ctxinf/atuin-web-manage"
-  version "1.0.4"
+  version "2.0.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/ctxinf/atuin-web-manage/releases/download/1.0.4/atuin-web-manage-aarch64-apple-darwin.tar.xz"
-      sha256 "481b873b68a003b695f1e5f491badefdad40e3a77a3b87d282aea85420c631fc"
+      url "https://github.com/ctxinf/atuin-web-manage/releases/download/2.0.0/atuin-web-manage-aarch64-apple-darwin.tar.xz"
+      sha256 "72c5f5648e9b4344add1ef972cf8673b4a85fb58e51c66b6e82d51e944dd25af"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/ctxinf/atuin-web-manage/releases/download/1.0.4/atuin-web-manage-x86_64-apple-darwin.tar.xz"
-      sha256 "46a8ab9b409dd782c7c1872b191aca11e4e719df0d4cd373d789008364e032df"
+      url "https://github.com/ctxinf/atuin-web-manage/releases/download/2.0.0/atuin-web-manage-x86_64-apple-darwin.tar.xz"
+      sha256 "430d0936a840a0efab106f52f1a4d1b1c1c039061f43a4f409e20ed5180ccb4e"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/ctxinf/atuin-web-manage/releases/download/1.0.4/atuin-web-manage-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "69301a8449d73a7ab0e743611fd514cfa4bd03c0b30979a3b7271b1fe0bfe799"
+      url "https://github.com/ctxinf/atuin-web-manage/releases/download/2.0.0/atuin-web-manage-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "e48c63388da1898f7a5ae2f6dafa91b217970e3d284ef7e3e38e981a2c88bcf7"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/ctxinf/atuin-web-manage/releases/download/1.0.4/atuin-web-manage-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "0bf840c3310733a365eb04a5795f8808923fe315f3f7a3998ebbaade0c81a22b"
+      url "https://github.com/ctxinf/atuin-web-manage/releases/download/2.0.0/atuin-web-manage-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "6cc7e11e867b909b44cb70094348e78429b492af147db7a16ec3e4444395f105"
     end
   end
   license any_of: ["MIT", "Apache-2.0"]
@@ -47,10 +47,18 @@ class AtuinWebManage < Formula
   end
 
   def install
-    bin.install "atuin-web-manage" if OS.mac? && Hardware::CPU.arm?
-    bin.install "atuin-web-manage" if OS.mac? && Hardware::CPU.intel?
-    bin.install "atuin-web-manage" if OS.linux? && Hardware::CPU.arm?
-    bin.install "atuin-web-manage" if OS.linux? && Hardware::CPU.intel?
+    if OS.mac? && Hardware::CPU.arm?
+      bin.install "atuin-web-manage"
+    end
+    if OS.mac? && Hardware::CPU.intel?
+      bin.install "atuin-web-manage"
+    end
+    if OS.linux? && Hardware::CPU.arm?
+      bin.install "atuin-web-manage"
+    end
+    if OS.linux? && Hardware::CPU.intel?
+      bin.install "atuin-web-manage"
+    end
 
     install_binary_aliases!
 
