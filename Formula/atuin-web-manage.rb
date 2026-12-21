@@ -1,25 +1,25 @@
 class AtuinWebManage < Formula
   desc "A local web UI for managing atuin shell history"
   homepage "https://github.com/ctxinf/atuin-web-manage"
-  version "2.0.1"
+  version "2.0.2"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/ctxinf/atuin-web-manage/releases/download/2.0.1/atuin-web-manage-aarch64-apple-darwin.tar.xz"
-      sha256 "f8e904ac4df6c57f82d35fd295c1aff4c8412d024237fab0ca210d1483c27c35"
+      url "https://github.com/ctxinf/atuin-web-manage/releases/download/2.0.2/atuin-web-manage-aarch64-apple-darwin.tar.xz"
+      sha256 "f5f3ee7e01ecccaea66d8300a7196d0733b6af258f12fa14219d5ec4d05c8ac9"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/ctxinf/atuin-web-manage/releases/download/2.0.1/atuin-web-manage-x86_64-apple-darwin.tar.xz"
-      sha256 "c8cc8086e9e7c914802c5bc599a3baef1e37a29b77315f4e46f36bc7f1da470e"
+      url "https://github.com/ctxinf/atuin-web-manage/releases/download/2.0.2/atuin-web-manage-x86_64-apple-darwin.tar.xz"
+      sha256 "44a3e65aea51f9ea6b924d34b4d3e63638899caae2d0de36772e0e8038bb47ff"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/ctxinf/atuin-web-manage/releases/download/2.0.1/atuin-web-manage-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "c39aa7596cc92f366864a5723392c442bc474ee51ae3aec335480bdde723b897"
+      url "https://github.com/ctxinf/atuin-web-manage/releases/download/2.0.2/atuin-web-manage-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "2a5dcbe2227a2c1384f36cce334f53ad9d71a85faf8faf02120981222537d9ec"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/ctxinf/atuin-web-manage/releases/download/2.0.1/atuin-web-manage-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "24673ef11cbcd86cc1001c822526ba9cf46fa9794ed4a2a5f3a3e1156ecfaf3d"
+      url "https://github.com/ctxinf/atuin-web-manage/releases/download/2.0.2/atuin-web-manage-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "82d8ff049f96a3ab500d12efe29418f722a442cfea0b6fbc1e0026c8f3235a81"
     end
   end
   license any_of: ["MIT", "Apache-2.0"]
