@@ -3,7 +3,7 @@ class Pshare < Formula
   homepage "https://github.com/ctxinf/PocketShare"
   version "0.3.1"
 
-  on_mac do
+  on_macos do
     on_arm do
       url "https://github.com/ctxinf/PocketShare/releases/download/v0.3.1/PocketShare-aarch64-apple-darwin.tar.gz"
       sha256 "b4fdc33992f3914ceadc1b36194d84b00c498cfbd942041c0f591a9e7deb0b9f"
